@@ -1,0 +1,13 @@
+{
+  "name": "ai对话记录一键导出",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node scripts/build.js",
+    "verify": "npm run test && npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

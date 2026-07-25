@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ai对话记录一键导出</title>
+    <link rel="stylesheet" href="./popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>ai对话记录一键导出</h1>
+        <button id="refresh" type="button" title="刷新页面状态">刷新</button>
+      </header>
+
+      <section id="status" class="status">正在检测页面...</section>
+
+      <section class="toolbar">
+        <select id="format" aria-label="Export format">
+          <option value="word">DOCX</option>
+          <option value="pdf">PDF</option>
+          <option value="pdf-print">高保真PDF</option>
+          <option value="markdown">Markdown</option>
+          <option value="html">HTML</option>
+          <option value="txt">TXT</option>
+          <option value="json">JSON</option>
+          <option value="excel">Excel</option>
+          <option value="ppt">PPT</option>
+          <option value="long-image">长图</option>
+        </select>
+        <button id="export" type="button">导出当前会话</button>
+      </section>
+
+      <section id="messages" class="messages" aria-label="提示">
+        页面内也会出现“导出单次对话”和“批量导出对话”按钮。
+      </section>
+    </main>
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

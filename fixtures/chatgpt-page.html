@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Fixture ChatGPT Conversation</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #f9fafb;
+      }
+
+      main {
+        max-width: 780px;
+        margin: 40px auto;
+        padding: 24px;
+        background: #fff;
+      }
+
+      article {
+        margin: 0 0 24px;
+        padding: 18px;
+        border: 1px solid #e5e7eb;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article data-testid="conversation-turn-1">
+        <div data-message-author-role="user">
+          <p>请比较两个方案。</p>
+        </div>
+      </article>
+      <article data-testid="conversation-turn-2">
+        <div data-message-author-role="assistant">
+          <h2>结论</h2>
+          <p>方案 A 更适合当前阶段。</p>
+          <pre><code class="language-js">const score = 8;</code></pre>
+          <table>
+            <tr><th>方案</th><th>分数</th></tr>
+            <tr><td>A</td><td>8</td></tr>
+            <tr><td>B</td><td>6</td></tr>
+          </table>
+        </div>
+      </article>
+      <article data-testid="conversation-turn-3">
+        <div data-message-author-role="user">
+          <p>导出时保留表格和代码。</p>
+        </div>
+      </article>
+      <article data-testid="conversation-turn-4">
+        <div data-message-author-role="assistant">
+          <h2>导出要求</h2>
+          <ul>
+            <li>保留代码块</li>
+            <li>保留表格</li>
+          </ul>
+          <blockquote>这是一段引用。</blockquote>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
